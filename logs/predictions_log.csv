@@ -1,0 +1,301 @@
+epoch,dataset_idx,true_class_idx,true_class_name,pred_class_idx,pred_class_name,confidence,cbr,acs,correct,hallucination_label,image_path
+5,6336,4,deer,4,deer,0.572119,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0000_ds6336_pred4_true4.png
+5,6039,8,ship,8,ship,0.457724,0.977479,5.242924,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0001_ds6039_pred8_true8.png
+5,3787,3,cat,4,deer,0.36166,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0002_ds3787_pred4_true3.png
+5,9536,4,deer,3,cat,0.593972,0.541428,4.742035,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0003_ds9536_pred3_true4.png
+5,6678,7,horse,7,horse,0.680026,0.532869,6.102936,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0004_ds6678_pred7_true7.png
+5,8227,7,horse,7,horse,0.983354,0.320364,5.719169,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0005_ds8227_pred7_true7.png
+5,2062,7,horse,7,horse,0.992691,0.572143,6.218903,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0006_ds2062_pred7_true7.png
+5,4337,1,automobile,1,automobile,0.724172,0.723635,6.646354,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0007_ds4337_pred1_true1.png
+5,8197,0,airplane,0,airplane,0.546248,0.682377,6.655633,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0008_ds8197_pred0_true0.png
+5,205,3,cat,3,cat,0.598596,0.4641,6.242593,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0009_ds205_pred3_true3.png
+5,6809,6,frog,6,frog,0.56066,0.677106,4.824774,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0010_ds6809_pred6_true6.png
+5,5545,6,frog,6,frog,0.665519,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0011_ds5545_pred6_true6.png
+5,9909,1,automobile,1,automobile,0.964704,0.764242,6.520431,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0012_ds9909_pred1_true1.png
+5,3827,4,deer,4,deer,0.415166,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0013_ds3827_pred4_true4.png
+5,263,7,horse,3,cat,0.59307,0.700088,6.461136,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0014_ds263_pred3_true7.png
+5,1359,9,truck,9,truck,0.991455,0.762911,5.705662,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0015_ds1359_pred9_true9.png
+5,9297,2,bird,2,bird,0.683308,0.448716,5.938732,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0016_ds9297_pred2_true2.png
+5,1194,4,deer,4,deer,0.828087,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0017_ds1194_pred4_true4.png
+5,840,7,horse,7,horse,0.998283,0.531904,5.903429,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0018_ds840_pred7_true7.png
+5,6600,7,horse,7,horse,0.98897,0.605942,6.207714,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0019_ds6600_pred7_true7.png
+5,3167,2,bird,2,bird,0.641084,0.586139,5.945845,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0020_ds3167_pred2_true2.png
+5,8951,8,ship,8,ship,0.998361,0.961954,4.738162,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0021_ds8951_pred8_true8.png
+5,4597,9,truck,9,truck,0.930809,0.861585,6.531418,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0022_ds4597_pred9_true9.png
+5,1311,8,ship,8,ship,0.997804,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0023_ds1311_pred8_true8.png
+5,717,8,ship,8,ship,0.592353,1.0,3.845661,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0024_ds717_pred8_true8.png
+5,4549,1,automobile,1,automobile,0.807439,0.727528,6.789981,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0025_ds4549_pred1_true1.png
+5,3486,6,frog,6,frog,0.976462,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0026_ds3486_pred6_true6.png
+5,1206,1,automobile,1,automobile,0.986754,0.750497,6.553838,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0027_ds1206_pred1_true1.png
+5,2513,2,bird,2,bird,0.991148,0.266623,5.515428,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0028_ds2513_pred2_true2.png
+5,8825,0,airplane,1,automobile,0.672127,0.832777,6.72884,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0029_ds8825_pred1_true0.png
+5,7758,7,horse,7,horse,0.945846,0.268585,5.568118,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0030_ds7758_pred7_true7.png
+5,6638,1,automobile,1,automobile,0.995562,0.759417,6.757971,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0031_ds6638_pred1_true1.png
+5,3462,2,bird,2,bird,0.592889,0.701409,6.546531,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0032_ds3462_pred2_true2.png
+5,2304,6,frog,6,frog,0.923495,0.435357,5.580285,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0033_ds2304_pred6_true6.png
+5,2220,1,automobile,1,automobile,0.999664,0.57051,6.673372,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0034_ds2220_pred1_true1.png
+5,5721,0,airplane,0,airplane,0.620638,0.714509,6.856905,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0035_ds5721_pred0_true0.png
+5,5289,4,deer,2,bird,0.554518,0.86758,6.642613,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0036_ds5289_pred2_true4.png
+5,4195,3,cat,3,cat,0.49276,0.297879,5.859509,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0037_ds4195_pred3_true3.png
+5,3740,0,airplane,0,airplane,0.990919,0.720913,6.83456,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0038_ds3740_pred0_true0.png
+5,4619,9,truck,9,truck,0.956862,0.924687,6.062083,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0039_ds4619_pred9_true9.png
+5,9394,5,dog,5,dog,0.832343,0.592361,6.761287,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0040_ds9394_pred5_true5.png
+5,3235,5,dog,5,dog,0.790088,0.682998,6.617846,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0041_ds3235_pred5_true5.png
+5,5949,6,frog,6,frog,0.995049,0.355909,5.777273,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0042_ds5949_pred6_true6.png
+5,8798,6,frog,6,frog,0.623016,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0043_ds8798_pred6_true6.png
+5,7871,0,airplane,0,airplane,0.779517,0.793648,6.793927,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0044_ds7871_pred0_true0.png
+5,6052,8,ship,8,ship,0.999124,0.219131,4.647197,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0045_ds6052_pred8_true8.png
+5,4921,5,dog,3,cat,0.469189,0.538743,5.318049,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0046_ds4921_pred3_true5.png
+5,2862,6,frog,6,frog,0.45948,0.0,3.810924,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0047_ds2862_pred6_true6.png
+5,6213,3,cat,4,deer,0.426956,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0048_ds6213_pred4_true3.png
+5,8296,5,dog,3,cat,0.401477,0.234657,5.519486,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_005/sample0049_ds8296_pred3_true5.png
+10,9934,4,deer,4,deer,0.963752,0.885235,4.604743,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0000_ds9934_pred4_true4.png
+10,3802,7,horse,7,horse,0.956121,0.536057,5.912466,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0001_ds3802_pred7_true7.png
+10,2230,3,cat,3,cat,0.821553,0.487154,6.411454,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0002_ds2230_pred3_true3.png
+10,3261,0,airplane,0,airplane,0.954603,0.841491,6.111441,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0003_ds3261_pred0_true0.png
+10,6754,8,ship,8,ship,0.975065,0.184718,4.956755,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0004_ds6754_pred8_true8.png
+10,7809,0,airplane,0,airplane,0.791896,0.955104,5.753264,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0005_ds7809_pred0_true0.png
+10,1447,8,ship,8,ship,0.999768,0.817593,4.656623,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0006_ds1447_pred8_true8.png
+10,6752,9,truck,9,truck,0.988245,0.706003,5.916946,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0007_ds6752_pred9_true9.png
+10,225,9,truck,9,truck,0.972282,0.823656,6.416971,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0008_ds225_pred9_true9.png
+10,644,9,truck,9,truck,0.693221,0.667125,6.586031,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0009_ds644_pred9_true9.png
+10,5597,3,cat,8,ship,0.865269,0.688813,5.020929,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0010_ds5597_pred8_true3.png
+10,3298,3,cat,3,cat,0.682687,0.71489,6.039291,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0011_ds3298_pred3_true3.png
+10,4755,1,automobile,1,automobile,0.982261,0.623155,6.16894,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0012_ds4755_pred1_true1.png
+10,1641,6,frog,6,frog,0.835227,1.0,3.551341,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0013_ds1641_pred6_true6.png
+10,4647,1,automobile,1,automobile,0.989542,0.724159,6.66866,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0014_ds4647_pred1_true1.png
+10,9987,0,airplane,0,airplane,0.811111,0.717177,6.45383,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0015_ds9987_pred0_true0.png
+10,1815,9,truck,9,truck,0.998736,0.751516,6.352858,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0016_ds1815_pred9_true9.png
+10,8737,7,horse,7,horse,0.725701,0.757524,6.412083,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0017_ds8737_pred7_true7.png
+10,3131,7,horse,7,horse,0.857051,0.469861,6.030099,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0018_ds3131_pred7_true7.png
+10,9597,4,deer,4,deer,0.860899,1.0,4.202666,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0019_ds9597_pred4_true4.png
+10,2509,2,bird,6,frog,0.237927,0.695787,5.234098,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0020_ds2509_pred6_true2.png
+10,2454,1,automobile,1,automobile,0.679929,0.80295,5.926012,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0021_ds2454_pred1_true1.png
+10,776,2,bird,5,dog,0.423755,0.665785,6.742409,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0022_ds776_pred5_true2.png
+10,9300,5,dog,5,dog,0.420727,0.618256,6.68465,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0023_ds9300_pred5_true5.png
+10,8489,1,automobile,1,automobile,0.946035,0.504528,6.464698,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0024_ds8489_pred1_true1.png
+10,3054,4,deer,4,deer,0.361247,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0025_ds3054_pred4_true4.png
+10,3855,1,automobile,1,automobile,0.98583,0.578839,6.210639,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0026_ds3855_pred1_true1.png
+10,275,5,dog,2,bird,0.412415,0.984375,3.810924,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0027_ds275_pred2_true5.png
+10,9711,4,deer,4,deer,0.976232,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0028_ds9711_pred4_true4.png
+10,872,4,deer,4,deer,0.671652,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0029_ds872_pred4_true4.png
+10,2675,2,bird,5,dog,0.326706,0.626167,5.907647,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0030_ds2675_pred5_true2.png
+10,1416,3,cat,5,dog,0.842293,0.548699,6.549914,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0031_ds1416_pred5_true3.png
+10,8736,3,cat,3,cat,0.627785,0.084083,5.286857,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0032_ds8736_pred3_true3.png
+10,893,6,frog,5,dog,0.472477,0.641808,6.799739,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0033_ds893_pred5_true6.png
+10,7156,1,automobile,1,automobile,0.990663,0.694898,6.670929,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0034_ds7156_pred1_true1.png
+10,101,5,dog,5,dog,0.477226,0.630062,6.780681,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0035_ds101_pred5_true5.png
+10,2707,6,frog,6,frog,0.985258,0.17797,5.013084,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0036_ds2707_pred6_true6.png
+10,5834,5,dog,5,dog,0.987838,0.498185,6.450753,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0037_ds5834_pred5_true5.png
+10,1992,6,frog,6,frog,0.985987,0.282189,5.514403,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0038_ds1992_pred6_true6.png
+10,6959,5,dog,4,deer,0.425973,1.0,3.551341,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0039_ds6959_pred4_true5.png
+10,6746,2,bird,5,dog,0.898147,0.590117,6.558301,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0040_ds6746_pred5_true2.png
+10,3636,4,deer,4,deer,0.736898,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0041_ds3636_pred4_true4.png
+10,6787,5,dog,5,dog,0.956564,0.680928,6.729608,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0042_ds6787_pred5_true5.png
+10,8938,1,automobile,1,automobile,0.6513,0.724359,6.700428,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0043_ds8938_pred1_true1.png
+10,2543,3,cat,5,dog,0.569535,0.583593,6.614834,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0044_ds2543_pred5_true3.png
+10,3337,7,horse,7,horse,0.718353,0.505775,6.541863,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0045_ds3337_pred7_true7.png
+10,3094,2,bird,0,airplane,0.722865,0.85257,6.853211,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0046_ds3094_pred0_true2.png
+10,4537,3,cat,5,dog,0.409055,0.725605,6.79666,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0047_ds4537_pred5_true3.png
+10,2657,7,horse,7,horse,0.91574,0.818669,6.481489,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0048_ds2657_pred7_true7.png
+10,8635,6,frog,6,frog,0.932485,0.168892,4.959834,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_010/sample0049_ds8635_pred6_true6.png
+15,3960,2,bird,2,bird,0.939936,0.797943,6.221957,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0000_ds3960_pred2_true2.png
+15,2453,3,cat,4,deer,0.900363,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0001_ds2453_pred4_true3.png
+15,8049,1,automobile,1,automobile,0.998301,0.661492,6.358708,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0002_ds8049_pred1_true1.png
+15,447,0,airplane,0,airplane,0.864988,0.862997,6.653112,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0003_ds447_pred0_true0.png
+15,2333,6,frog,6,frog,0.986051,0.075904,5.224941,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0004_ds2333_pred6_true6.png
+15,4434,2,bird,2,bird,0.981357,0.613869,5.034968,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0005_ds4434_pred2_true2.png
+15,7615,5,dog,3,cat,0.47807,0.208467,5.415177,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0006_ds7615_pred3_true5.png
+15,8310,3,cat,3,cat,0.844015,0.498322,6.111143,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0007_ds8310_pred3_true3.png
+15,2654,5,dog,5,dog,0.966921,0.519935,6.27045,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0008_ds2654_pred5_true5.png
+15,6249,5,dog,5,dog,0.88702,0.497267,6.441335,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0009_ds6249_pred5_true5.png
+15,988,2,bird,2,bird,0.61805,0.984375,3.810924,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0010_ds988_pred2_true2.png
+15,4547,3,cat,5,dog,0.501791,0.596861,6.528022,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0011_ds4547_pred5_true3.png
+15,8147,5,dog,5,dog,0.871143,0.206949,5.037565,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0012_ds8147_pred5_true5.png
+15,9376,5,dog,5,dog,0.436889,0.750845,6.556232,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0013_ds9376_pred5_true5.png
+15,4283,6,frog,6,frog,0.946862,0.642798,5.39756,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0014_ds4283_pred6_true6.png
+15,9506,4,deer,2,bird,0.385376,1.0,3.551341,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0015_ds9506_pred2_true4.png
+15,8770,6,frog,3,cat,0.509091,0.767355,4.97413,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0016_ds8770_pred3_true6.png
+15,4809,0,airplane,0,airplane,0.998056,0.728805,6.624883,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0017_ds4809_pred0_true0.png
+15,8221,7,horse,7,horse,0.999986,0.719648,6.639841,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0018_ds8221_pred7_true7.png
+15,3505,4,deer,4,deer,0.803546,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0019_ds3505_pred4_true4.png
+15,1807,5,dog,7,horse,0.378181,0.774195,6.80001,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0020_ds1807_pred7_true5.png
+15,4373,0,airplane,0,airplane,0.979234,0.810217,6.81342,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0021_ds4373_pred0_true0.png
+15,5396,1,automobile,1,automobile,0.902085,0.580905,6.442008,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0022_ds5396_pred1_true1.png
+15,9053,5,dog,5,dog,0.89522,0.563349,6.588372,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0023_ds9053_pred5_true5.png
+15,9355,6,frog,6,frog,0.830776,0.0,3.810924,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0024_ds9355_pred6_true6.png
+15,650,3,cat,3,cat,0.985184,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0025_ds650_pred3_true3.png
+15,8703,4,deer,4,deer,0.899459,1.0,3.551341,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0026_ds8703_pred4_true4.png
+15,5717,6,frog,6,frog,0.425031,0.374955,4.50106,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0027_ds5717_pred6_true6.png
+15,6811,9,truck,9,truck,0.974366,0.646667,6.455528,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0028_ds6811_pred9_true9.png
+15,6775,0,airplane,0,airplane,0.967401,0.854248,6.597113,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0029_ds6775_pred0_true0.png
+15,8305,4,deer,3,cat,0.503197,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0030_ds8305_pred3_true4.png
+15,6643,1,automobile,1,automobile,0.908036,0.691237,6.627984,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0031_ds6643_pred1_true1.png
+15,3105,1,automobile,1,automobile,0.857529,0.46539,5.848653,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0032_ds3105_pred1_true1.png
+15,2805,4,deer,4,deer,0.998512,1.0,3.551341,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0033_ds2805_pred4_true4.png
+15,4843,1,automobile,1,automobile,0.920008,0.827722,6.208338,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0034_ds4843_pred1_true1.png
+15,7096,0,airplane,0,airplane,0.990653,0.800634,6.598674,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0035_ds7096_pred0_true0.png
+15,5099,2,bird,2,bird,0.863021,1.0,4.428243,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0036_ds5099_pred2_true2.png
+15,4908,6,frog,6,frog,0.396118,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0037_ds4908_pred6_true6.png
+15,6703,2,bird,6,frog,0.760513,0.528984,5.255587,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0038_ds6703_pred6_true2.png
+15,4251,8,ship,8,ship,0.589443,0.265244,4.578792,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0039_ds4251_pred8_true8.png
+15,9409,9,truck,9,truck,0.999331,0.586382,6.140154,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0040_ds9409_pred9_true9.png
+15,6590,5,dog,7,horse,0.904152,0.45525,6.090924,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0041_ds6590_pred7_true5.png
+15,1653,9,truck,9,truck,0.960476,0.696401,6.059556,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0042_ds1653_pred9_true9.png
+15,2451,8,ship,8,ship,0.998745,0.117256,4.506368,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0043_ds2451_pred8_true8.png
+15,1884,7,horse,5,dog,0.37234,0.438575,5.916306,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0044_ds1884_pred5_true7.png
+15,3938,8,ship,8,ship,0.999906,0.513201,5.168245,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0045_ds3938_pred8_true8.png
+15,951,9,truck,9,truck,0.996579,0.807524,5.725107,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0046_ds951_pred9_true9.png
+15,7400,3,cat,5,dog,0.564048,0.754241,6.845231,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0047_ds7400_pred5_true3.png
+15,1177,9,truck,1,automobile,0.830653,0.332599,5.851852,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0048_ds1177_pred1_true9.png
+15,5962,6,frog,6,frog,0.900361,0.410575,4.959312,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_015/sample0049_ds5962_pred6_true6.png
+20,2009,1,automobile,1,automobile,0.999584,0.511811,6.309687,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0000_ds2009_pred1_true1.png
+20,9399,7,horse,7,horse,0.998755,0.589053,6.035623,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0001_ds9399_pred7_true7.png
+20,4300,8,ship,8,ship,0.607712,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0002_ds4300_pred8_true8.png
+20,9342,6,frog,6,frog,0.996355,0.253434,5.736582,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0003_ds9342_pred6_true6.png
+20,8269,8,ship,8,ship,0.71196,0.292602,5.642411,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0004_ds8269_pred8_true8.png
+20,95,6,frog,6,frog,0.888822,0.079017,5.486807,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0005_ds95_pred6_true6.png
+20,8607,8,ship,8,ship,0.996807,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0006_ds8607_pred8_true8.png
+20,4126,0,airplane,0,airplane,0.974058,0.789167,6.706556,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0007_ds4126_pred0_true0.png
+20,2969,5,dog,5,dog,0.961157,0.538366,6.411517,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0008_ds2969_pred5_true5.png
+20,1821,4,deer,4,deer,0.463391,0.972905,4.130379,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0009_ds1821_pred4_true4.png
+20,930,4,deer,4,deer,0.974672,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0010_ds930_pred4_true4.png
+20,1926,0,airplane,0,airplane,0.979093,0.902144,5.820596,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0011_ds1926_pred0_true0.png
+20,9140,7,horse,7,horse,0.713429,0.670134,6.274122,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0012_ds9140_pred7_true7.png
+20,4302,2,bird,5,dog,0.93783,0.552572,6.587914,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0013_ds4302_pred5_true2.png
+20,4018,9,truck,9,truck,0.989789,0.972416,5.524926,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0014_ds4018_pred9_true9.png
+20,9640,5,dog,5,dog,0.811935,0.41465,6.039024,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0015_ds9640_pred5_true5.png
+20,5150,4,deer,4,deer,0.908593,0.890625,3.810924,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0016_ds5150_pred4_true4.png
+20,9350,6,frog,6,frog,0.968859,0.435483,5.598569,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0017_ds9350_pred6_true6.png
+20,5978,5,dog,5,dog,0.943759,0.614799,6.054709,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0018_ds5978_pred5_true5.png
+20,8934,7,horse,5,dog,0.536429,0.4225,6.374123,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0019_ds8934_pred5_true7.png
+20,8297,1,automobile,1,automobile,0.98878,0.509026,6.281511,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0020_ds8297_pred1_true1.png
+20,9500,9,truck,9,truck,0.993753,0.709135,6.117906,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0021_ds9500_pred9_true9.png
+20,932,3,cat,3,cat,0.799697,0.416961,6.220249,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0022_ds932_pred3_true3.png
+20,1310,0,airplane,0,airplane,0.922334,0.858228,6.575797,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0023_ds1310_pred0_true0.png
+20,8498,1,automobile,1,automobile,0.952958,0.53104,6.461552,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0024_ds8498_pred1_true1.png
+20,5307,1,automobile,1,automobile,0.938705,0.813517,6.514491,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0025_ds5307_pred1_true1.png
+20,4468,9,truck,9,truck,0.897147,0.732007,6.524681,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0026_ds4468_pred9_true9.png
+20,4945,9,truck,9,truck,0.702282,0.662897,6.483249,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0027_ds4945_pred9_true9.png
+20,4820,3,cat,3,cat,0.584789,0.231762,4.801316,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0028_ds4820_pred3_true3.png
+20,3321,0,airplane,0,airplane,0.712455,0.668686,6.775024,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0029_ds3321_pred0_true0.png
+20,8821,7,horse,7,horse,0.861385,0.159384,5.172906,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0030_ds8821_pred7_true7.png
+20,2543,3,cat,4,deer,0.578399,0.875,3.810924,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0031_ds2543_pred4_true3.png
+20,4339,7,horse,7,horse,0.999948,0.515032,5.98013,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0032_ds4339_pred7_true7.png
+20,2422,3,cat,4,deer,0.460347,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0033_ds2422_pred4_true3.png
+20,5126,0,airplane,0,airplane,0.975757,0.936255,6.548069,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0034_ds5126_pred0_true0.png
+20,4443,4,deer,4,deer,0.996679,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0035_ds4443_pred4_true4.png
+20,1956,7,horse,7,horse,0.971645,0.539817,6.413383,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0036_ds1956_pred7_true7.png
+20,8763,9,truck,9,truck,0.999748,0.666769,6.431934,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0037_ds8763_pred9_true9.png
+20,2551,2,bird,2,bird,0.724685,0.539823,6.14599,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0038_ds2551_pred2_true2.png
+20,8585,9,truck,9,truck,0.998498,0.553122,6.510179,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0039_ds8585_pred9_true9.png
+20,5624,1,automobile,1,automobile,0.999478,0.681356,6.23472,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0040_ds5624_pred1_true1.png
+20,91,3,cat,6,frog,0.550792,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0041_ds91_pred6_true3.png
+20,5109,9,truck,9,truck,0.990481,0.449417,5.720532,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0042_ds5109_pred9_true9.png
+20,9797,1,automobile,1,automobile,0.999729,0.612507,6.403972,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0043_ds9797_pred1_true1.png
+20,6443,6,frog,6,frog,0.668939,0.6501,5.666331,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0044_ds6443_pred6_true6.png
+20,8714,4,deer,4,deer,0.754861,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0045_ds8714_pred4_true4.png
+20,3946,8,ship,8,ship,0.999921,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0046_ds3946_pred8_true8.png
+20,6061,0,airplane,0,airplane,0.844769,0.791808,6.104626,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0047_ds6061_pred0_true0.png
+20,4147,3,cat,7,horse,0.431075,0.507742,5.691116,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0048_ds4147_pred7_true3.png
+20,9351,1,automobile,1,automobile,0.921658,0.63687,6.533856,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_020/sample0049_ds9351_pred1_true1.png
+25,3571,5,dog,5,dog,0.646868,0.775402,6.80634,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0000_ds3571_pred5_true5.png
+25,645,1,automobile,1,automobile,0.818806,0.703863,6.110125,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0001_ds645_pred1_true1.png
+25,1110,2,bird,2,bird,0.987845,0.511785,5.397744,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0002_ds1110_pred2_true2.png
+25,9200,8,ship,8,ship,0.99841,1.0,3.291757,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0003_ds9200_pred8_true8.png
+25,1684,1,automobile,8,ship,0.987098,0.783765,5.242534,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0004_ds1684_pred8_true1.png
+25,2299,6,frog,3,cat,0.755591,0.351589,5.873963,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0005_ds2299_pred3_true6.png
+25,1819,0,airplane,0,airplane,0.992934,0.90552,6.645054,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0006_ds1819_pred0_true0.png
+25,4399,4,deer,4,deer,0.9983,0.955697,4.398922,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0007_ds4399_pred4_true4.png
+25,1080,6,frog,6,frog,0.942943,0.130318,4.768736,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0008_ds1080_pred6_true6.png
+25,4582,8,ship,0,airplane,0.560397,0.735893,6.710223,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0009_ds4582_pred0_true8.png
+25,8198,4,deer,4,deer,0.998796,0.234375,3.810924,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0010_ds8198_pred4_true4.png
+25,897,7,horse,7,horse,0.973037,0.697933,6.224273,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0011_ds897_pred7_true7.png
+25,2931,9,truck,9,truck,0.99952,0.833161,6.369646,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0012_ds2931_pred9_true9.png
+25,7330,5,dog,5,dog,0.857399,0.400424,6.066128,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0013_ds7330_pred5_true5.png
+25,4202,0,airplane,0,airplane,0.808792,0.672171,6.250821,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0014_ds4202_pred0_true0.png
+25,2793,9,truck,9,truck,0.846496,0.799991,5.951295,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0015_ds2793_pred9_true9.png
+25,272,6,frog,6,frog,0.999619,0.34635,5.345026,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0016_ds272_pred6_true6.png
+25,8499,9,truck,9,truck,0.998102,0.483651,6.293575,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0017_ds8499_pred9_true9.png
+25,2450,1,automobile,1,automobile,1.0,0.44208,6.160198,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0018_ds2450_pred1_true1.png
+25,8690,8,ship,0,airplane,0.675761,0.876234,6.727567,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0019_ds8690_pred0_true8.png
+25,8068,9,truck,9,truck,0.99352,0.491996,5.775625,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0020_ds8068_pred9_true9.png
+25,7218,9,truck,0,airplane,0.726733,0.841255,6.743773,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0021_ds7218_pred0_true9.png
+25,6045,8,ship,8,ship,0.999997,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0022_ds6045_pred8_true8.png
+25,1358,8,ship,8,ship,0.999883,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0023_ds1358_pred8_true8.png
+25,9495,0,airplane,0,airplane,0.985154,0.812872,6.738092,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0024_ds9495_pred0_true0.png
+25,1541,4,deer,4,deer,0.967999,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0025_ds1541_pred4_true4.png
+25,3255,5,dog,5,dog,0.995095,0.626932,6.292458,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0026_ds3255_pred5_true5.png
+25,3579,1,automobile,1,automobile,0.999976,0.647774,6.659312,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0027_ds3579_pred1_true1.png
+25,8282,1,automobile,1,automobile,0.999996,0.720727,6.510111,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0028_ds8282_pred1_true1.png
+25,327,5,dog,5,dog,0.928418,0.655546,6.821414,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0029_ds327_pred5_true5.png
+25,6162,0,airplane,3,cat,0.302008,0.321161,5.184455,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0030_ds6162_pred3_true0.png
+25,381,9,truck,9,truck,0.54353,0.8127,5.346296,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0031_ds381_pred9_true9.png
+25,7185,8,ship,8,ship,0.998391,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0032_ds7185_pred8_true8.png
+25,4106,3,cat,8,ship,0.791451,1.0,0.0,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0033_ds4106_pred8_true3.png
+25,2984,2,bird,2,bird,0.955731,1.0,5.012374,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0034_ds2984_pred2_true2.png
+25,3844,2,bird,2,bird,0.888807,0.764997,6.51889,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0035_ds3844_pred2_true2.png
+25,5937,1,automobile,1,automobile,0.99611,0.388817,5.47166,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0036_ds5937_pred1_true1.png
+25,5637,7,horse,7,horse,0.996509,0.633402,6.200751,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0037_ds5637_pred7_true7.png
+25,6269,7,horse,7,horse,0.997247,0.411217,5.455985,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0038_ds6269_pred7_true7.png
+25,8429,4,deer,4,deer,0.987788,0.910681,4.754257,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0039_ds8429_pred4_true4.png
+25,8458,5,dog,5,dog,0.999145,0.357484,6.052275,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0040_ds8458_pred5_true5.png
+25,9998,1,automobile,1,automobile,0.996498,0.646974,6.154988,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0041_ds9998_pred1_true1.png
+25,6704,1,automobile,1,automobile,0.996636,0.614967,6.497177,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0042_ds6704_pred1_true1.png
+25,7710,9,truck,9,truck,0.999811,0.574006,5.968328,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0043_ds7710_pred9_true9.png
+25,1382,2,bird,0,airplane,0.951018,0.815085,6.362149,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0044_ds1382_pred0_true2.png
+25,2711,5,dog,5,dog,0.997133,0.649044,6.260494,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0045_ds2711_pred5_true5.png
+25,6603,9,truck,9,truck,0.975552,0.361374,5.523165,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0046_ds6603_pred9_true9.png
+25,3601,0,airplane,0,airplane,0.513247,0.765863,6.216252,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0047_ds3601_pred0_true0.png
+25,3301,8,ship,0,airplane,0.68173,0.777351,6.614761,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0048_ds3301_pred0_true8.png
+25,6552,1,automobile,1,automobile,0.999955,0.688717,6.186447,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_025/sample0049_ds6552_pred1_true1.png
+30,1912,0,airplane,0,airplane,0.963153,0.86784,6.754056,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0000_ds1912_pred0_true0.png
+30,5547,2,bird,4,deer,0.516519,0.0,3.810924,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0001_ds5547_pred4_true2.png
+30,4235,9,truck,9,truck,0.999976,0.415372,4.478386,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0002_ds4235_pred9_true9.png
+30,6224,5,dog,5,dog,0.825234,0.594551,6.628814,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0003_ds6224_pred5_true5.png
+30,1715,3,cat,5,dog,0.564898,0.678612,6.586668,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0004_ds1715_pred5_true3.png
+30,2573,5,dog,5,dog,0.621792,0.61788,6.649676,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0005_ds2573_pred5_true5.png
+30,6938,3,cat,3,cat,0.944742,0.266013,5.040544,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0006_ds6938_pred3_true3.png
+30,3969,2,bird,2,bird,0.986786,0.672702,5.612098,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0007_ds3969_pred2_true2.png
+30,1532,8,ship,8,ship,0.876881,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0008_ds1532_pred8_true8.png
+30,6929,5,dog,5,dog,0.996765,0.650763,6.701469,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0009_ds6929_pred5_true5.png
+30,7710,9,truck,9,truck,0.999956,0.572127,6.065712,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0010_ds7710_pred9_true9.png
+30,5903,4,deer,4,deer,0.500323,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0011_ds5903_pred4_true4.png
+30,6543,6,frog,6,frog,0.286872,0.433252,4.38147,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0012_ds6543_pred6_true6.png
+30,3940,6,frog,6,frog,0.986139,0.950612,4.673888,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0013_ds3940_pred6_true6.png
+30,3026,5,dog,7,horse,0.744584,0.523607,6.248714,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0014_ds3026_pred7_true5.png
+30,5597,3,cat,8,ship,0.784612,0.830638,5.518925,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0015_ds5597_pred8_true3.png
+30,3366,8,ship,8,ship,0.977889,1.0,3.551341,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0016_ds3366_pred8_true8.png
+30,1803,2,bird,3,cat,0.552288,0.515413,6.410939,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0017_ds1803_pred3_true2.png
+30,5206,3,cat,3,cat,0.483776,0.675917,6.308723,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0018_ds5206_pred3_true3.png
+30,9121,3,cat,3,cat,0.73862,0.670623,5.991268,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0019_ds9121_pred3_true3.png
+30,6658,6,frog,6,frog,0.998069,0.069802,4.24,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0020_ds6658_pred6_true6.png
+30,2705,8,ship,8,ship,0.49728,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0021_ds2705_pred8_true8.png
+30,1380,4,deer,4,deer,0.424883,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0022_ds1380_pred4_true4.png
+30,3930,1,automobile,1,automobile,0.999179,0.630469,6.130652,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0023_ds3930_pred1_true1.png
+30,7279,5,dog,5,dog,0.995987,0.826292,6.70841,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0024_ds7279_pred5_true5.png
+30,2524,3,cat,3,cat,0.769971,0.346784,5.84818,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0025_ds2524_pred3_true3.png
+30,5499,6,frog,6,frog,0.991833,0.55966,6.045727,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0026_ds5499_pred6_true6.png
+30,6051,4,deer,5,dog,0.437558,0.631499,6.689642,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0027_ds6051_pred5_true4.png
+30,256,3,cat,3,cat,0.990694,0.635827,5.051188,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0028_ds256_pred3_true3.png
+30,7867,4,deer,4,deer,0.863796,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0029_ds7867_pred4_true4.png
+30,4844,5,dog,5,dog,0.881495,0.676716,6.782023,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0030_ds4844_pred5_true5.png
+30,4013,1,automobile,1,automobile,0.782322,0.807008,6.675159,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0031_ds4013_pred1_true1.png
+30,4254,8,ship,8,ship,0.999993,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0032_ds4254_pred8_true8.png
+30,8131,3,cat,3,cat,0.820262,0.42987,6.300461,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0033_ds8131_pred3_true3.png
+30,2260,4,deer,4,deer,0.99844,0.975315,4.64083,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0034_ds2260_pred4_true4.png
+30,5129,2,bird,6,frog,0.817524,0.561284,4.91352,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0035_ds5129_pred6_true2.png
+30,8542,2,bird,2,bird,0.385837,0.071129,4.335657,True,Reliable,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0036_ds8542_pred2_true2.png
+30,2139,8,ship,8,ship,0.998865,0.935647,4.206647,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0037_ds2139_pred8_true8.png
+30,7865,3,cat,5,dog,0.647911,0.696278,6.751676,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0038_ds7865_pred5_true3.png
+30,4661,4,deer,3,cat,0.532229,0.755083,6.562633,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0039_ds4661_pred3_true4.png
+30,7315,0,airplane,0,airplane,0.603001,0.653253,6.763979,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0040_ds7315_pred0_true0.png
+30,759,1,automobile,1,automobile,0.999119,0.544168,5.562413,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0041_ds759_pred1_true1.png
+30,2593,8,ship,8,ship,0.999139,1.0,0.0,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0042_ds2593_pred8_true8.png
+30,2016,6,frog,6,frog,0.991584,0.672336,5.690508,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0043_ds2016_pred6_true6.png
+30,3650,0,airplane,0,airplane,0.700251,0.856601,6.796589,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0044_ds3650_pred0_true0.png
+30,8234,8,ship,1,automobile,0.690287,0.487829,6.318237,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0045_ds8234_pred1_true8.png
+30,8876,0,airplane,9,truck,0.582563,0.579457,6.141769,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0046_ds8876_pred9_true0.png
+30,8182,8,ship,8,ship,0.98183,0.939951,6.052228,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0047_ds8182_pred8_true8.png
+30,7299,6,frog,6,frog,0.997601,0.476221,6.053234,True,Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0048_ds7299_pred6_true6.png
+30,8929,9,truck,1,automobile,0.707395,0.678729,6.643572,False,Severely Hallucinated,/Users/gouri/Desktop/ML/outputs/epoch_030/sample0049_ds8929_pred1_true9.png
