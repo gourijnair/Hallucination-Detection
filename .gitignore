@@ -1,0 +1,5 @@
+models/
+data/
+*.pth
+*.tar.gz
+.DS_Store
